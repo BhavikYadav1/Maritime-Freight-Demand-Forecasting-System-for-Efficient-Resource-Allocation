@@ -1,0 +1,9 @@
+test_approximate_tour (test_algorithms.TestCourierAlgorithms.test_approximate_tour) ... ok
+test_dijkstra_path (test_algorithms.TestCourierAlgorithms.test_dijkstra_path) ... ok
+test_knapsack (test_algorithms.TestCourierAlgorithms.test_knapsack) ... ok
+test_priority_sort (test_algorithms.TestCourierAlgorithms.test_priority_sort) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

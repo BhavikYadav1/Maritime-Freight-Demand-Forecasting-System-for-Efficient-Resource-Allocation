@@ -1,0 +1,1 @@
+Capture your own screenshots after launching the app with: streamlit run main.py. Recommended captures: (1) editable parcel input table, (2) generated priority and knapsack results, (3) shortest-path table and approximate tour. Screenshots are intentionally not fabricated in this starter package.
